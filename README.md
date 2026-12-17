@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hola, soy Zeasy 🦭
 
-<!--
-**zEaSy021/zEaSy021** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ciberseguridad · Redes · PowerShell**
 
-Here are some ideas to get you started:
+¿Qué ocurre en mi equipo cuando abro una página web? Esa es una de las preguntas con las que aprendo a programar. Me gusta seguir el recorrido de una conexión y escribir pequeños scripts para entender lo que veo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Una prueba en PowerShell
+
+Para ver qué aplicaciones mantienen conexiones TCP abiertas en Windows, puedes ejecutar esta consulta de solo lectura.
+
+```powershell
+Get-NetTCPConnection -State Established |
+    Group-Object OwningProcess |
+    Sort-Object Count -Descending |
+    Select-Object -First 5 Count, @{Name='PID'; Expression={$_.Name}}
+```
+
+Cada fila muestra un proceso. **Count** indica cuántas conexiones tiene abiertas y **PID** permite localizarlo en la pestaña *Detalles* del Administrador de tareas.
+
+> 🧪 **Prueba a comparar** los resultados antes y después de abrir el navegador. Una sola pestaña puede generar varias conexiones y el número cambia mientras la página carga.
