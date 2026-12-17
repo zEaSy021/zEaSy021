@@ -1,8 +1,6 @@
-# Hola, soy Zeasy 🦭
+![Zeasy · Ciberseguridad, redes y PowerShell · Foca ASCII animada](./zeasy.svg)
 
-**Ciberseguridad · Redes · PowerShell**
-
-¿Qué ocurre en mi equipo cuando abro una página web? Esa es una de las preguntas con las que aprendo a programar. Me gusta seguir el recorrido de una conexión y escribir pequeños scripts para entender lo que veo.
+**Hola, soy Zeasy.** ¿Qué ocurre en mi equipo cuando abro una página web? Esa es una de las preguntas con las que aprendo a programar. Me gusta seguir el recorrido de una conexión y escribir pequeños scripts para entender lo que veo.
 
 ## Una prueba en PowerShell
 
