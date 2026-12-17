@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title">
+<title id="title">Zeasy · Foca ASCII flotando bajo las estrellas</title>
+<defs>
+  <linearGradient id="sea" x2="1" y2=".5"><stop stop-color="#08152b"/><stop offset="1" stop-color="#10394c"/></linearGradient>
+  <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#e1ffff"/><stop offset="1" stop-color="#44e1cd"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#89deff" opacity=".14"/></pattern>
+</defs>
+<style>
+text {font-family:'Courier New',monospace;white-space:pre}
+.float {animation:float 3.8s ease-in-out infinite}
+.eyes {animation:blink 4.6s steps(1) infinite}
+.shut {opacity:0;animation:blink 4.6s steps(1) infinite;animation-name:shut}
+.wave {animation:wave 6s linear infinite}
+.star {animation:pulse 2.8s ease-in-out infinite alternate}
+.cursor {animation:pulse .8s steps(2) infinite alternate}
+@keyframes float {50%{transform:translate(0,-12px)}}
+@keyframes blink {0%,94%{opacity:1}95%,98%{opacity:0}99%,100%{opacity:1}}
+@keyframes shut {0%,94%{opacity:0}95%,98%{opacity:1}99%,100%{opacity:0}}
+@keyframes wave {to{transform:translateX(-96px)}}
+@keyframes pulse {from{opacity:.25}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="300" rx="22" fill="url(#sea)"/>
+<rect width="1000" height="300" rx="22" fill="url(#grid)"/>
+<g font-size="17" fill="#8eb9d1"><text x="45" y="42">zeasy@ocean  ~  $ whoami</text><text x="952" y="42" text-anchor="end" fill="#66efce">[ 021 ]</text></g>
+<g transform="translate(46 73) scale(1.04 1)" font-weight="bold" font-size="25" fill="url(#ice)" xml:space="preserve">
+<text y="18">######  ######   ####   #####   #    #</text>
+<text y="39">    ##  ##      ##  ##  ##      ##  ##</text>
+<text y="60">   ##   #####   ######  #####    #### </text>
+<text y="81">  ##    ##      ##  ##     ##     ##  </text>
+<text y="102">######  ######  ##  ##  #####     ##  </text>
+</g>
+<text x="46" y="224" fill="#e1efff" font-size="20">&gt; ciberseguridad / redes / powershell<tspan class="cursor" fill="#59f2cc">_</tspan></text>
+<g fill="#fcd896" font-size="24" class="star"><text x="693" y="79">+</text><text x="913" y="112">*</text><text x="642" y="195">.</text><text x="842" y="63">.</text></g>
+<g class="float" text-anchor="middle" font-weight="bold" font-size="24" fill="#e2faff" xml:space="preserve">
+<text x="807" y="108">    .-~~~~~-.    </text>
+<text x="807" y="131">  .'         '.  </text>
+<text x="807" y="154"> /             \ </text>
+<text x="807" y="154" class="eyes">  o     o  </text>
+<text x="807" y="154" class="shut">  -     -  </text>
+<text x="807" y="177">|   =  (Y)  =   |</text>
+<text x="807" y="199"> \    '---'    / </text>
+<text x="807" y="221">_.'-._     _.-'._</text>
+<text x="807" y="242">(___.-'~~~'-.___)</text>
+</g>
+<g fill="#43cfca" font-size="20" opacity=".74" class="wave"><text y="265" textLength="1152" lengthAdjust="spacingAndGlyphs">~._.~~._~._.~~._~._.~~._~._.~~._~._.~~._~._.~~._~._.~~._~._.~~._~._.~~._~._.~~._~._.~~._~._.~~._</text></g>
+<g fill="#59b2e3" font-size="19" opacity=".44" class="wave" style="animation-direction:reverse;animation-duration:9s"><text y="286" textLength="1152" lengthAdjust="spacingAndGlyphs">._~._~~_._~._~~_._~._~~_._~._~~_._~._~~_._~._~~_._~._~~_._~._~~_._~._~~_._~._~~_._~._~~_._~._~~_</text></g>
+</svg>
