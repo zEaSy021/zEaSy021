@@ -10,6 +10,14 @@
 
 [Ver el código y la guía de uso →](https://github.com/zEaSy021/Ipgeo#readme)
 
+## Proyecto destacado · [Ink Rush 3D](https://github.com/zEaSy021/InkRush3D)
+
+¿Hasta dónde puedes llegar sin chocar? En **Ink Rush 3D**, un juego de carreras infinitas hecho con Godot y GDScript, acompañas a Nova Noir por tres mundos. Esquiva obstáculos, atraviesa portales y recoge monedas para personalizar su ropa y mejorar los potenciadores.
+
+[![Nova Noir corre por Distrito 07 en una animación ASCII](https://raw.githubusercontent.com/zEaSy021/InkRush3D/main/docs/ink-rush.gif)](https://github.com/zEaSy021/InkRush3D)
+
+[Ver el código y cómo jugar →](https://github.com/zEaSy021/InkRush3D#readme) · [Créditos del modelo de Vault Models y licencia CC BY 4.0](https://github.com/zEaSy021/InkRush3D/blob/main/CREDITS.md)
+
 ## Una prueba en PowerShell
 
 Para ver qué aplicaciones mantienen conexiones TCP abiertas en Windows, puedes ejecutar esta consulta de solo lectura.
