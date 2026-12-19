@@ -22,6 +22,6 @@
 
 ¿Y si tu compañera de escritorio pudiera buscarte una foto y enseñártela sin salir del chat? **Capri** es una aplicación para Windows 11 hecha con Python y PySide6. Se queda en miniatura mientras trabajas y vuelve a tamaño completo al conversar contigo. Puedes usar ChatGPT mediante Codex o elegir un modelo local de Ollama.
 
-[![Capri en ASCII animado con pelo fucsia y visor verde](https://raw.githubusercontent.com/zEaSy021/project-capricorn/main/Capri.svg)](https://github.com/zEaSy021/project-capricorn)
+[![Capri saluda, guiña un ojo y flota sobre una ciudad de neón en una animación ASCII](https://raw.githubusercontent.com/zEaSy021/project-capricorn/main/Capri.gif)](https://github.com/zEaSy021/project-capricorn)
 
 [Ver el código y la guía de uso →](https://github.com/zEaSy021/project-capricorn#readme) · [Descargar Capri para Windows →](https://github.com/zEaSy021/project-capricorn/releases/latest)
