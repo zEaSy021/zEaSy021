@@ -17,18 +17,3 @@
 [![Nova Noir corre por Distrito 07 en una animación ASCII](https://raw.githubusercontent.com/zEaSy021/InkRush3D/main/docs/ink-rush.gif)](https://github.com/zEaSy021/InkRush3D)
 
 [Ver el código y cómo jugar →](https://github.com/zEaSy021/InkRush3D#readme) · [Créditos del modelo de Vault Models y licencia CC BY 4.0](https://github.com/zEaSy021/InkRush3D/blob/main/CREDITS.md)
-
-## Una prueba en PowerShell
-
-Para ver qué aplicaciones mantienen conexiones TCP abiertas en Windows, puedes ejecutar esta consulta de solo lectura.
-
-```powershell
-Get-NetTCPConnection -State Established |
-    Group-Object OwningProcess |
-    Sort-Object Count -Descending |
-    Select-Object -First 5 Count, @{Name='PID'; Expression={$_.Name}}
-```
-
-Cada fila muestra un proceso. **Count** indica cuántas conexiones tiene abiertas y **PID** permite localizarlo en la pestaña *Detalles* del Administrador de tareas.
-
-> 🧪 **Prueba a comparar** los resultados antes y después de abrir el navegador. Una sola pestaña puede generar varias conexiones y el número cambia mientras la página carga.
